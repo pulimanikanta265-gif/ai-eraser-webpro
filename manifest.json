@@ -1,0 +1,9 @@
+{
+"name":"AI Eraser",
+"short_name":"AI Eraser",
+"start_url":"./index.html",
+"display":"standalone",
+"background_color":"#0d0d0d",
+"theme_color":"#00E5FF",
+"icons":[]
+}
